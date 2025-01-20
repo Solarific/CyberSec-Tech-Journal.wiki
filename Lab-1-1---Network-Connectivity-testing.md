@@ -1,10 +1,10 @@
-A brief (one sentence) summary describing what you did in the lab.
+A brief (one sentence) summary describing what you did in the lab.<br />
 ##This lab was a basic intro to how networks interact with eachother, and how we can utilize our dev tools.
 
-Any commands or instructions that you found useful and will need to use again in the future.
+Any commands or instructions that you found useful and will need to use again in the future.<br />
 ##NSlookup I feel will be a useful command for future assingments.
 
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.<br />
 ##I had no problems during the lab
 
 for a more torough run through of my lab and answers to the lab questions, click this link

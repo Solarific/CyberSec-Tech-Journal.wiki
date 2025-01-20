@@ -3,7 +3,6 @@ This lab was a basic intro to how networks interact with eachother, and how we c
 
 Any commands or instructions that you found useful and will need to use again in the future.
 NSlookup I feel will be a useful command for future assingments.
-![](C:\Users\roflw\Downloads\ipconfigall.png)
 
 Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
 I had no problems during the lab

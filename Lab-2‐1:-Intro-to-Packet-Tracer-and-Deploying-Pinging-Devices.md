@@ -1,5 +1,5 @@
-A brief (one sentence) summary describing what you did in the lab.
-Getting familiar with packet tracer and its use cases.
+**A brief (one sentence) summary describing what you did in the lab.
+> Getting familiar with packet tracer and its use cases.
 
 Any commands or instructions that you found useful and will need to use again in the future.
 Being able to navigate the submenu and understanding where everything is and how it works was useful.

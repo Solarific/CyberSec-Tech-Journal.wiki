@@ -1,17 +1,18 @@
 **A brief (one sentence) summary describing what you did in the lab.<br />**
-> Using packet tracer to see how HTTP b
+> Using packet tracer to see how switchers and servers/routers interact 
 
 **Any commands or instructions that you found useful and will need to use again in the future.<br />**
-> NSlookup I feel will be a useful command for future assingments.
+> ping command continues to be on top
 
 
 **Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.<br />**
-> I had no problems during the lab
+> no problems at all thankfully, simple packet tracer lab
 
-**for a more torough run through of my lab and answers to the lab questions, click this link**
-[hello world](https://docs.google.com/document/d/1PeTB-FKzgqI0nRCL6hpDYAgztS-J6zZoGX-5Xn37qdQ/edit?usp=sharing)
+**Document the use of "Simulation Mode"**
+> Simulation mode allowed us to see the packet we sent to the server through web browser, and then witnessed the returned HTTP packet to our laptop from the server. We took a step by step until we reached an HTTP packet as shown by the sub menu of simulation mode
 
+**Document how to save configurations on routers**
+config>settings>NVRAM (SAVE)
 
-Document the use of "Simulation Mode"
-Document how to save configurations on routers
-Enter useful Packet Tracer Tips/Tricks you pick up
+**Enter useful Packet Tracer Tips/Tricks you pick up**
+Using simulation mode and the filter to only get the packets we need

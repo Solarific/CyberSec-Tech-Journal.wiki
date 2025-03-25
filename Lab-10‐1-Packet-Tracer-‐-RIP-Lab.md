@@ -9,8 +9,7 @@
 **Lab report**
 
 
->![image]
-![{A62FBAE0-5702-4D4B-87CF-9BD2B2D6E247}](https://github.com/user-attachments/assets/1fff3208-a3e7-4a46-aed8-b8906f2c6fbf)
+>![{A62FBAE0-5702-4D4B-87CF-9BD2B2D6E247}](https://github.com/user-attachments/assets/1fff3208-a3e7-4a46-aed8-b8906f2c6fbf)
 
 
 

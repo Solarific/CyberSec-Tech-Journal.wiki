@@ -13,12 +13,12 @@
 
 > configuring RIPv2 on Cisco <br />
 > Here is the configuration for R2 in our example:<br />
->>From "config" mode type:<br /> <br />
+>From "config" mode type:<br /> <br />
 >>>router rip<br /><br />
->>This will now put you in "router config mode"<br /> <br />
->>Then specify the version with<br /> <br />
+>This will now put you in "router config mode"<br /> <br />
+>Then specify the version with<br /> <br />
 >>>version 2<br /> <br />
->>And then specify the networks directly connected to Router 2<br /> <br />
+>And then specify the networks directly connected to Router 2<br /> <br />
 >>>network 192.168.30.0<br /> <br />
 >>>network 10.10.20.0<br /> <br />
 

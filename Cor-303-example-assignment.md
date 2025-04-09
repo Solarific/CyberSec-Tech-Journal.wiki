@@ -10,12 +10,12 @@ and then told it to generate a course title and description
 ------------------------ GENERATION -------------------------
  AI-Generated Sample Title + Description:
 Course Title:
-🧠 “Power Circuits: AI, Ethics, and the Future of Human Governance”
+🧠 “Divided Power Circuits: AI, Ethics, and the Future of Human Governance”
 
 Course Description:
-Who holds the power in a world run by algorithms? This course invites students to explore how artificial intelligence shapes—and is shaped by—systems of governance, inequality, and social control. We’ll critically examine the rise of techno-oligarchies, the ethical dilemmas of AI-driven decision-making, and the urgent need for inclusive, diverse perspectives in the development and deployment of these technologies.
+Who holds the power in a world run by algorithms? Does AI see color, specicies, bias? This course invites students to explore how artificial intelligence shapes—and is shaped by—systems of governance, inequality, and social control. We’ll critically examine the rise of techno-oligarchies, the ethical dilemmas of AI-driven decision-making, and the urgent need for inclusive, diverse perspectives in the development and deployment of these technologies.
 
-Through speculative scenarios, interactive workshops, and real-world case studies (including a deep dive into Claude AI), students will unpack the hidden logics behind AI’s rise and reflect on who benefits—and who gets left out. Our final project challenges students to co-design an alternative tech future: one grounded in equity, transparency, and collective responsibility.
+Through speculative scenarios, interactive workshops, and real-world case studies, students will unpack the hidden logics behind AI’s rise and reflect on who benefits—and who gets left out. 
 
 Whether you’re a coder, creator, or critic, this course will empower you to question the defaults and reimagine how we govern ourselves and our machines.
 

@@ -19,3 +19,20 @@ Through speculative scenarios, interactive workshops, and real-world case studie
 
 Whether you’re a coder, creator, or critic, this course will empower you to question the defaults and reimagine how we govern ourselves and our machines.
 
+------------------------ GENERATION -------------------------
+
+Course Learning Outcomes
+By the end of this course, students will be able to:
+
+Critically analyze how AI technologies reinforce or challenge existing systems of governance, inequality, and power, with particular attention to race, species, and structural bias.
+
+Identify and evaluate the ethical implications of AI design and deployment across diverse social, political, and professional contexts.
+
+Research and map the influence of key players (tech corporations, policymakers, developers) shaping AI futures at the local, national, and global level.
+
+Imagine and prototype alternative models of AI-driven systems that prioritize equity, inclusion, and human dignity.
+
+Develop a framework for the responsible and sophisticated use of AI in professional and creative fields, recognizing both its capabilities and limitations.
+
+Collaborate in diverse teams to examine, challenge, and propose ways to disrupt the techno-oligarchic status quo using interdisciplinary and speculative strategies.
+

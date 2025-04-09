@@ -1,0 +1,1 @@
+I first asked the AI to summarize all the information contained within the assignment at hand. There was a lot to parse through so I wanted to make it a bit easier on me. 

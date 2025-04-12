@@ -33,3 +33,21 @@ Research key players (tech corporations, policymakers, developers) shaping AI fu
 Create and evaluate new models of AI-driven systems that prioritize equity and inclusion
 
 Develop a framework sophisticated use of AI in professional and creative fields, recognizing both its capabilities and limitations.
+
+
+Assignment Idea:
+Assignment Title:
+ "ChatGPT: Mapping Bias, Power, and Possibility in the Machine"
+Assignment Overview:
+ In this project, students will critically investigate ChatGPT as both a product and symptom of AI’s entanglement with corporate power, ethics, and diversity. Rather than writing about it, students will build and document a public-facing resource or intervention that explores the question:
+"How can AI systems like ChatGPT be reimagined for equitable, ethical, and diverse futures?"
+
+Project Deliverables:
+Students can choose one of the following formats:
+🎲 Bias Map: Create an interactive digital map, zine, or website that visualizes examples of racial, social, and cultural bias found in ChatGPT responses. Annotate it with historical context and propose corrective design principles.
+
+
+🗳️ Policy Toolkit: Draft a set of ethical policy recommendations or user guidelines for institutions (schools, businesses, or governments) planning to implement ChatGPT-like systems. Your toolkit should address transparency, equity, and human oversight.
+
+
+🧪 Creative Intervention: Design a speculative AI conversation scenario, short fiction, or roleplay where ChatGPT challenges or subverts its own biases, power relationships, and limitations. Use this as a way to reflect on the machine’s governance logic and your own human values.

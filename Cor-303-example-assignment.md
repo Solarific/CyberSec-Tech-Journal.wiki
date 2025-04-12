@@ -24,15 +24,12 @@ Whether you’re a coder, creator, or critic, this course will empower you to qu
 Course Learning Outcomes
 By the end of this course, students will be able to:
 
-Critically analyze how AI technologies reinforce or challenge existing systems of governance, inequality, and power, with particular attention to race, species, and structural bias.
+Critically analyze how AI technologies reinforce or challenge existing systems of governance, inequality, and power, in parellel to race, species, and structural bias.
 
-Identify and evaluate the ethical implications of AI design and deployment across diverse social, political, and professional contexts.
+Identify ethical implications of skewed AI designs and deployment across diverse social, political, and professional contexts.
 
-Research and map the influence of key players (tech corporations, policymakers, developers) shaping AI futures at the local, national, and global level.
+Research key players (tech corporations, policymakers, developers) shaping AI futures at all levels of the global chain.
 
-Imagine and prototype alternative models of AI-driven systems that prioritize equity, inclusion, and human dignity.
+Create and evaluate new models of AI-driven systems that prioritize equity and inclusion
 
-Develop a framework for the responsible and sophisticated use of AI in professional and creative fields, recognizing both its capabilities and limitations.
-
-Collaborate in diverse teams to examine, challenge, and propose ways to disrupt the techno-oligarchic status quo using interdisciplinary and speculative strategies.
-
+Develop a framework sophisticated use of AI in professional and creative fields, recognizing both its capabilities and limitations.

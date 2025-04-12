@@ -52,3 +52,19 @@ Project Deliverables Possibilities:
 🗳️ Policy Toolkit: Draft a set of ethical policy recommendations or user guidelines for institutions (schools, businesses, or governments) planning to implement ChatGPT-like systems. Your toolkit should address transparency, equity, and human oversight.
 
 🧪 Creative Intervention: Design a speculative AI conversation scenario, short fiction, or roleplay where ChatGPT challenges or subverts its own biases, power relationships, and limitations. Use this as a way to reflect on the machine’s governance logic and your own human values.
+
+
+
+
+------------------------ GENERATION -------------------------
+
+<html>
+<body>
+<!--StartFragment-->
+Week | Date | Contents | Notes
+-- | -- | -- | --
+
+
+</tbody><!--EndFragment-->
+</body>
+</html>

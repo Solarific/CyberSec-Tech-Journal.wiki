@@ -30,7 +30,7 @@ Security Frameworks -
  - [SABSA](https://en.wikipedia.org/wiki/Sherwood_Applied_Business_Security_Architecture): “methodology for developing business-driven, risk and opportunity focused Security Architectures at both enterprise and solutions level that traceably support business objectives.”
 
 People, Procedures, Technology -
-<img width="522" height="442" alt="image" src="https://github.com/user-attachments/assets/97dc86d8-7926-4617-8c3b-a82f84dc2df6" />
+ - <img width="522" height="442" alt="image" src="https://github.com/user-attachments/assets/97dc86d8-7926-4617-8c3b-a82f84dc2df6" />
 
 
 Policies, Procedures & Processes - 

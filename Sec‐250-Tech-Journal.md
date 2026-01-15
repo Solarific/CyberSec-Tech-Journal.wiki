@@ -1,1 +1,2 @@
-Sec-250 Tech Journal!
+### #Notes
+## [[Lecture 1 Notes]]

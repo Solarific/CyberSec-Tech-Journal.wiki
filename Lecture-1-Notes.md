@@ -12,15 +12,15 @@
  - Software: Operating System Security, Application Security, Software utilities/tools
  - People: Awareness of Risks/Motivation/Training
 
-**Defense in Depth - **
+**Defense in Depth -**
  - Information Security Architecture considering all layers without omitting any of them
 
-**Security Threats - **
+**Security Threats -**
  - Human Threats
  - Legal Threats
  - Software Threats
 
-**Terms - **
+**Terms -**
  - IPS: An Intrusion Prevention System (IPS) identifies malicious traffic and blocks it from entering the organization's network. 
  - IDS: An intrusion detection system (IDS) is a network security tool that monitors network traffic and devices for known malicious activity, suspicious activity or security policy violations
 
@@ -33,23 +33,23 @@
  ><img width="522" height="442" alt="image" src="https://github.com/user-attachments/assets/97dc86d8-7926-4617-8c3b-a82f84dc2df6" />
 
 
-**Policies, Procedures & Processes - **
+**Policies, Procedures & Processes -**
  - Access Control Policy
  - Backup Policy
  - Restrictions on Software Installations and Use Policy
  - Acceptable Use of Assets Policy
 
-**Risk Assesment - **
+**Risk Assesment -**
  - Risks in the context of the entire organization
  - Vulnerabilities and Threats to information assets
  - Current controls that are in place 
  - Planning and Architecture
 
-**Mind the Gap Analysis - **
+**Mind the Gap Analysis -**
  - Reveals unknown vulnerabilities
  - Ensures our protection systems continue to work after changes. 
  - Periodical gap analysis to check on:
 
-**Operations & Monitoring - **
+**Operations & Monitoring -**
  - Operations (day-to-day activities) carried out according to established policies, procedures and processes. 
  - Monitoring threats so we can react to the them effectively and timely

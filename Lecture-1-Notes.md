@@ -2,6 +2,7 @@
 > - refers to the processes and methodologies that are designed to protect sensitive information or data from misuse.
 > - Common goal is to protect the Confidentiality, Integrity, and Availability (CIA) of data.
 > - protect| Information/People/Systems/Hardware.
+</br>
 
 **Consequences of Inadequate -**
 > - Who/What/Where/When = RISK ASSESMENT AND OR INCIDENT RESPONSE 

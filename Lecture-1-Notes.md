@@ -3,7 +3,7 @@
  - Common goal is to protect the Confidentiality, Integrity, and Availability (CIA) of data.
  - protect| Information/People/Systems/Hardware.
 
-**Consequences of Inadequate - **
+**Consequences of Inadequate -**
  - Who/What/Where/When = RISK ASSESMENT AND OR INCIDENT RESPONSE 
 
 **Layers of Security -**

@@ -4,6 +4,8 @@
 > - protect| Information/People/Systems/Hardware.
 </br>
 
+
+
 **Consequences of Inadequate -**
 > - Who/What/Where/When = RISK ASSESMENT AND OR INCIDENT RESPONSE 
 

@@ -1,3 +1,6 @@
+Secret Word - CyberSecurity
+<br />
+<br />
 **Information Security -**
 > - Refers to the processes and methodologies that are designed to protect sensitive information or data from misuse.
 > - Common goal is to protect the Confidentiality, Integrity, and Availability (CIA) of data.
